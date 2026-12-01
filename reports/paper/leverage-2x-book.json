@@ -1,11 +1,11 @@
 {
   "started_on": "2026-10-09",
   "leverage": 2.0,
-  "value": 93960.03428715278,
-  "level_at_rebalance": 17011.140625,
-  "rebalanced_on": "2026-10-30",
+  "value": 89359.81769293094,
+  "level_at_rebalance": 16635.779296875,
+  "rebalanced_on": "2026-12-01",
   "risk_on": true,
-  "signal_month": "2026-10",
+  "signal_month": "2026-11",
   "start_level": 17496.51953125,
   "log": [
     {
@@ -24,6 +24,15 @@
       "average": 16327.86,
       "risk_on": true,
       "value": 93960.03,
+      "action": "HOLD 2.0x THE S&P 500 (re-lever)"
+    },
+    {
+      "date": "2026-12-01",
+      "signal_month": "2026-11",
+      "month_end_level": 16500.53,
+      "average": 16433.8,
+      "risk_on": true,
+      "value": 89359.82,
       "action": "HOLD 2.0x THE S&P 500 (re-lever)"
     }
   ],
@@ -197,6 +206,11 @@
       "date": "2026-11-27",
       "level": 16393.86,
       "value": 86747.95
+    },
+    {
+      "date": "2026-12-01",
+      "level": 16635.78,
+      "value": 89359.82
     }
   ]
 }

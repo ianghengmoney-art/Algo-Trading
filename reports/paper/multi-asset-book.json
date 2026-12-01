@@ -1,24 +1,24 @@
 {
   "started_on": "2026-10-10",
   "leverage": 3.82,
-  "value": 145277.57418030628,
-  "rebalanced_on": "2026-10-30",
-  "signal_month": "2026-10",
+  "value": 138440.3598210481,
+  "rebalanced_on": "2026-12-01",
+  "signal_month": "2026-11",
   "exposure": {
-    "US stocks": 138740.0833421925,
-    "Intl stocks": 138740.0833421925,
+    "US stocks": 132210.54362910092,
+    "Intl stocks": 0.0,
     "Treasuries": 0.0,
     "Gold": 0.0
   },
   "price_at": {
-    "US stocks": 17011.140625,
-    "Intl stocks": 103.37000274658203,
-    "Treasuries": 91.4489974975586,
-    "Gold": 355.7799987792969
+    "US stocks": 16635.779296875,
+    "Intl stocks": 101.0,
+    "Treasuries": 90.5199966430664,
+    "Gold": 330.6199951171875
   },
   "in_trend": {
     "US stocks": true,
-    "Intl stocks": true,
+    "Intl stocks": false,
     "Treasuries": false,
     "Gold": false
   },
@@ -54,6 +54,21 @@
       },
       "changes": [],
       "gross_leverage": 1.91
+    },
+    {
+      "date": "2026-12-01",
+      "signal_month": "2026-11",
+      "value": 138440.36,
+      "in_trend": {
+        "US stocks": true,
+        "Intl stocks": false,
+        "Treasuries": false,
+        "Gold": false
+      },
+      "changes": [
+        "Intl stocks: SELL to T-bills"
+      ],
+      "gross_leverage": 0.95
     }
   ],
   "marks": [
@@ -395,6 +410,16 @@
         "Intl stocks": 100.52,
         "Treasuries": 91.66,
         "Gold": 334.4
+      }
+    },
+    {
+      "date": "2026-12-01",
+      "value": 138440.36,
+      "prices": {
+        "US stocks": 16635.7793,
+        "Intl stocks": 101.0,
+        "Treasuries": 90.52,
+        "Gold": 330.62
       }
     }
   ]

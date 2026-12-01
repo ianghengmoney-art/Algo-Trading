@@ -8,24 +8,20 @@
       994.4808620558134,
       "2026-10-09"
     ],
-    "EFO": [
-      1491.7212930837202,
-      "2026-10-09"
-    ],
     "SGOV": [
-      637.2132125609511,
-      "2026-10-30"
+      2040.9639367578197,
+      "2026-12-01"
     ]
   },
   "in_trend": {
     "US stocks": true,
-    "Intl stocks": true,
+    "Intl stocks": false,
     "Treasuries": false,
     "Gold": false
   },
-  "signal_month": "2026-10",
-  "orders": 2,
-  "commissions": 2.0,
+  "signal_month": "2026-11",
+  "orders": 3,
+  "commissions": 3.0,
   "log": [
     {
       "date": "2026-10-09",
@@ -41,6 +37,14 @@
       "signal_month": "2026-10",
       "equity_usd": 3028.64,
       "trades": []
+    },
+    {
+      "date": "2026-12-01",
+      "signal_month": "2026-11",
+      "equity_usd": 2858.27,
+      "trades": [
+        "SELL EFO to US$0 (was US$1,405)"
+      ]
     }
   ],
   "marks": [
@@ -208,6 +212,11 @@
       "date": "2026-11-27",
       "usd": 2811.99,
       "local": 3630.27
+    },
+    {
+      "date": "2026-12-01",
+      "usd": 2857.27,
+      "local": 3694.59
     }
   ]
 }
