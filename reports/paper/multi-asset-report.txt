@@ -1,0 +1,40 @@
+==============================================================================
+MULTI-ASSET TREND (MA) — PAPER TRADING · 2026-12-04 close
+==============================================================================
+3.82x total across 4 sleeves, each in its market while above its 10-month average, else T-bills (docs/LEVERAGE_STRATEGY.md)
+started 2026-10-10 · paper value 136,577 (-8.86% since the first signal)
+
+SLEEVES (signal of 2026-11, set 2026-12-01)
+  US stocks    (^SP500TR) IN  · month-end 16,500.53 vs average 16,433.80 (+0.4%) · exposure 132,211 · since rebalance -1.4%
+  Intl stocks  (EFA     ) OUT · month-end 100.43 vs average 102.78 (-2.3%) · exposure 0 · since rebalance +0.6%
+  Treasuries   (IEF     ) OUT · month-end 91.63 vs average 92.16 (-0.6%) · exposure 0 · since rebalance +0.4%
+  Gold         (GLD     ) OUT · month-end 332.15 vs average 397.19 (-16.4%) · exposure 0 · since rebalance +4.9%
+  gross exposure 130,345 = 0.95x of equity
+  next signals: the last trading day of this month
+
+MARGIN (futures; a call below 8% of gross exposure; set in scripts/leverage_config.json)
+  equity is 105% of exposure (started at 105%); 0% of the distance to a call used
+  status: OK
+
+Simulated only. Nothing here places an order.
+==============================================================================
+
+==============================================================================
+ETF VERSION — PAPER ACCOUNT, SGD 4,000 (started 2026-10-09)
+==============================================================================
+value SGD 3,652 (-8.70%) · US$2,821 (-9.71% in US$) · exposure 0.83x
+orders 3 · commissions US$3
+
+  ETF    sleeve             US$   share    shares     price
+  SGOV   T-bills          2,042     72%     20.33    100.47
+  UPRO   US stocks          778     28%      6.39    121.89
+  Simulated only. Nothing here places an order.
+==============================================================================
+
+FUTURES CONTRACT TICKET — US$138,440 account at 3.82x
+  sleeve       instrument                               target    qty     actual  off by
+  US stocks    Micro E-mini S&P 500 (MES)              132,211      4    146,080    +10%
+  Treasuries   10-year T-note (ZN)                           0      0          0     +0%
+  Gold         Micro gold (MGC)                              0      0          0     +0%
+  Intl stocks  EFA shares (EAFE futures too large)           0      0          0     +0%
+  Rounding to whole contracts moves each sleeve off its target; smaller accounts drift further.
