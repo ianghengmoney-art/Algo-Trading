@@ -69,10 +69,18 @@ def run_etf_book(state, cfg: dict, today: date) -> tuple[str, list[str]]:
         pts = source.get_prices(sym, today - timedelta(days=120), today)
         closes[sym] = [(p.price_date, p.adjusted_close or p.close) for p in pts
                        if not (still_open and p.price_date >= today)]
-    day = min(max(d for d, _ in c) for c in closes.values())
+    book = etf_paper.load(ETF_BOOK)
+    # Value on the latest close any symbol has. Only the ETFs held or about to
+    # be bought must reach it; a lagging quote for an ETF not in use (Yahoo
+    # sometimes posts one a day late) must not hold the whole book back.
+    day = max(max(d for d, _ in c) for c in closes.values() if c)
+    needed = set(book.lots) if book else {etf_paper.CASH_ETF}
+    needed |= {ETFS[s][0] for s, on in state.in_trend.items() if on}
+    stale = sorted(s for s in needed if not closes[s] or max(d for d, _ in closes[s]) < day)
+    if stale:
+        raise RuntimeError(f"no {day} close for {', '.join(stale)}")
     currency = cfg.get("currency", "SGD")
     fx = source.get_prices(f"{currency}=X", today - timedelta(days=10), today)[0].close
-    book = etf_paper.load(ETF_BOOK)
     book, trades = etf_paper.step(book, closes, state.in_trend, state.signal_month, day,
                                   fx, currency, float(cfg["amount"]),
                                   float(cfg.get("order_cost_usd", 1.0)))
