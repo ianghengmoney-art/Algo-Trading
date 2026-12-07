@@ -23,7 +23,7 @@ Simulated only. Nothing here places an order.
 ==============================================================================
 ETF VERSION — PAPER ACCOUNT, SGD 4,000 (started 2026-10-09)
 ==============================================================================
-value SGD 3,652 (-8.70%) · US$2,821 (-9.71% in US$) · exposure 0.83x
+value SGD 3,656 (-8.59%) · US$2,821 (-9.71% in US$) · exposure 0.83x
 orders 3 · commissions US$3
 
   ETF    sleeve             US$   share    shares     price
@@ -34,7 +34,7 @@ orders 3 · commissions US$3
 
 FUTURES CONTRACT TICKET — US$138,440 account at 3.82x
   sleeve       instrument                               target    qty     actual  off by
-  US stocks    Micro E-mini S&P 500 (MES)              132,211      4    146,080    +10%
+  US stocks    Micro E-mini S&P 500 (MES)              132,211      4    145,770    +10%
   Treasuries   10-year T-note (ZN)                           0      0          0     +0%
   Gold         Micro gold (MGC)                              0      0          0     +0%
   Intl stocks  EFA shares (EAFE futures too large)           0      0          0     +0%
