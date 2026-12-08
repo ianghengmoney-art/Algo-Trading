@@ -461,6 +461,16 @@
         "Treasuries": 90.97,
         "Gold": 346.38
       }
+    },
+    {
+      "date": "2026-12-08",
+      "value": 135877.91,
+      "prices": {
+        "US stocks": 16312.8799,
+        "Intl stocks": 101.55,
+        "Treasuries": 90.87,
+        "Gold": 344.61
+      }
     }
   ]
 }
