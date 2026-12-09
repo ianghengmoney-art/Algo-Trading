@@ -1,45 +1,45 @@
 ==============================================================================
-FACTOR STRATEGY v2 — PAPER TRADING (§13.11) · 2026-12-08
+FACTOR STRATEGY v2 — PAPER TRADING (§13.11) · 2026-12-09
 ==============================================================================
 started 2026-10-09 · 2.0 months of the 2-3 required
 companies screened each month: 1000 (fixed at the start)
 this run: marked to market only · last rebalance 2026-12-01
 
-value: 99,900 -> 99,580 (-0.32%)
-S&P 500 (dividends reinvested) over the same dates: -6.35%
-in stock picks: 99,580 (100.0%); following the index: 0
+value: 99,900 -> 99,549 (-0.35%)
+S&P 500 (dividends reinvested) over the same dates: -6.34%
+in stock picks: 99,549 (100.0%); following the index: 0
 
 OPEN PAPER POSITIONS
-  EBF (CIK0000033002): CORE-STABLE · bought 2026-10-09 at 22.77 · last 18.79 (-17.5%) · conviction 74 · FACTOR
-  HOV (CIK0000357294): CORE-STABLE · bought 2026-10-09 at 110.11 · last 62.63 (-43.1%) · conviction 71 · FACTOR
-  IT (CIK0000749251): CORE-STABLE · bought 2026-10-09 at 195.61 · last 191.17 (-2.3%) · conviction 70 · FACTOR
-  FICO (CIK0000814547): CORE-STABLE · bought 2026-10-09 at 708.14 · last 644.11 (-9.0%) · conviction 77 · FACTOR
-  CALY (CIK0000837465): CORE-STABLE · bought 2026-10-09 at 13.88 · last 17.93 (+29.1%) · conviction 83 · FACTOR
-  HCA (CIK0000860730): CORE-STABLE · bought 2026-10-09 at 445.46 · last 466.82 (+4.8%) · conviction 78 · FACTOR
-  GPOR (CIK0000874499): CORE-STABLE · bought 2026-10-09 at 164.80 · last 160.69 (-2.5%) · conviction 73 · FACTOR
-  BWA (CIK0000908255): CORE-STABLE · bought 2026-10-09 at 61.78 · last 49.30 (-20.2%) · conviction 70 · FACTOR
-  TNET (CIK0000937098): CORE-STABLE · bought 2026-10-09 at 66.56 · last 66.32 (-0.4%) · conviction 72 · FACTOR
-  ANF (CIK0001018840): CORE-STABLE · bought 2026-10-09 at 141.55 · last 179.50 (+26.8%) · conviction 81 · FACTOR
-  VLO (CIK0001035002): CORE-STABLE · bought 2026-10-09 at 444.24 · last 346.19 (-22.1%) · conviction 77 · FACTOR
-  DXCM (CIK0001093557): CORE-STABLE · bought 2026-10-09 at 84.49 · last 78.05 (-7.6%) · conviction 76 · FACTOR
-  CRM (CIK0001108524): CORE-STABLE · bought 2026-10-09 at 228.03 · last 183.38 (-19.6%) · conviction 70 · FACTOR
-  TPR (CIK0001116132): CORE-STABLE · bought 2026-10-09 at 115.94 · last 123.10 (+6.2%) · conviction 79 · FACTOR
-  HALO (CIK0001159036): CORE-GROWTH · bought 2026-10-09 at 109.95 · last 100.62 (-8.5%) · conviction 70 · FACTOR
-  CMPR (CIK0001262976): CORE-STABLE · bought 2026-12-01 at 57.01 · last 53.86 (-5.5%) · conviction 73 · FACTOR
-  TMUS (CIK0001283699): CORE-STABLE · bought 2026-10-09 at 171.48 · last 165.34 (-3.6%) · conviction 70 · FACTOR
-  LZ (CIK0001286139): CORE-STABLE · bought 2026-10-09 at 5.93 · last 4.62 (-22.1%) · conviction 70 · FACTOR
-  YELP (CIK0001345016): CORE-STABLE · bought 2026-10-09 at 19.39 · last 19.59 (+1.0%) · conviction 78 · FACTOR
-  NX (CIK0001423221): CORE-GROWTH · bought 2026-10-09 at 18.56 · last 17.76 (-4.3%) · conviction 70 · FACTOR
-  CARG (CIK0001494259): CORE-STABLE · bought 2026-10-09 at 29.27 · last 33.72 (+15.2%) · conviction 87 · FACTOR
-  BLMN (CIK0001546417): CORE-STABLE · bought 2026-12-01 at 11.25 · last 10.77 (-4.3%) · conviction 74 · FACTOR
-  EVER (CIK0001640428): CORE-GROWTH · bought 2026-10-09 at 20.76 · last 29.80 (+43.5%) · conviction 78 · FACTOR
-  TTD (CIK0001671933): CORE-STABLE · bought 2026-10-09 at 12.35 · last 15.35 (+24.3%) · conviction 72 · FACTOR
-  FTI (CIK0001681459): CORE-STABLE · bought 2026-10-09 at 69.70 · last 62.06 (-11.0%) · conviction 75 · FACTOR
-  CRCT (CIK0001828962): CORE-STABLE · bought 2026-10-09 at 6.41 · last 9.67 (+50.9%) · conviction 78 · FACTOR
-  DAVE (CIK0001841408): CORE-GROWTH · bought 2026-10-09 at 353.75 · last 241.25 (-31.8%) · conviction 87 · FACTOR
-  CCSI (CIK0001866633): CORE-STABLE · bought 2026-10-09 at 36.66 · last 43.14 (+17.7%) · conviction 77 · FACTOR
-  PHIN (CIK0001968915): CORE-STABLE · bought 2026-10-09 at 58.52 · last 69.29 (+18.4%) · conviction 71 · FACTOR
-  SUNC (CIK0002089661): CORE-STABLE · bought 2026-12-01 at 65.47 · last 65.55 (+0.1%) · conviction 75 · FACTOR
+  EBF (CIK0000033002): CORE-STABLE · bought 2026-10-09 at 22.77 · last 19.02 (-16.5%) · conviction 74 · FACTOR
+  HOV (CIK0000357294): CORE-STABLE · bought 2026-10-09 at 110.11 · last 66.95 (-39.2%) · conviction 71 · FACTOR
+  IT (CIK0000749251): CORE-STABLE · bought 2026-10-09 at 195.61 · last 185.69 (-5.1%) · conviction 70 · FACTOR
+  FICO (CIK0000814547): CORE-STABLE · bought 2026-10-09 at 708.14 · last 643.17 (-9.2%) · conviction 77 · FACTOR
+  CALY (CIK0000837465): CORE-STABLE · bought 2026-10-09 at 13.88 · last 17.67 (+27.3%) · conviction 83 · FACTOR
+  HCA (CIK0000860730): CORE-STABLE · bought 2026-10-09 at 445.46 · last 476.05 (+6.9%) · conviction 78 · FACTOR
+  GPOR (CIK0000874499): CORE-STABLE · bought 2026-10-09 at 164.80 · last 162.00 (-1.7%) · conviction 73 · FACTOR
+  BWA (CIK0000908255): CORE-STABLE · bought 2026-10-09 at 61.78 · last 49.49 (-19.9%) · conviction 70 · FACTOR
+  TNET (CIK0000937098): CORE-STABLE · bought 2026-10-09 at 66.56 · last 65.00 (-2.3%) · conviction 72 · FACTOR
+  ANF (CIK0001018840): CORE-STABLE · bought 2026-10-09 at 141.55 · last 174.53 (+23.3%) · conviction 81 · FACTOR
+  VLO (CIK0001035002): CORE-STABLE · bought 2026-10-09 at 444.24 · last 347.56 (-21.8%) · conviction 77 · FACTOR
+  DXCM (CIK0001093557): CORE-STABLE · bought 2026-10-09 at 84.49 · last 77.86 (-7.9%) · conviction 76 · FACTOR
+  CRM (CIK0001108524): CORE-STABLE · bought 2026-10-09 at 228.03 · last 174.77 (-23.4%) · conviction 70 · FACTOR
+  TPR (CIK0001116132): CORE-STABLE · bought 2026-10-09 at 115.94 · last 126.37 (+9.0%) · conviction 79 · FACTOR
+  HALO (CIK0001159036): CORE-GROWTH · bought 2026-10-09 at 109.95 · last 101.97 (-7.3%) · conviction 70 · FACTOR
+  CMPR (CIK0001262976): CORE-STABLE · bought 2026-12-01 at 57.01 · last 54.40 (-4.6%) · conviction 73 · FACTOR
+  TMUS (CIK0001283699): CORE-STABLE · bought 2026-10-09 at 171.48 · last 163.15 (-4.9%) · conviction 70 · FACTOR
+  LZ (CIK0001286139): CORE-STABLE · bought 2026-10-09 at 5.93 · last 4.52 (-23.8%) · conviction 70 · FACTOR
+  YELP (CIK0001345016): CORE-STABLE · bought 2026-10-09 at 19.39 · last 19.45 (+0.3%) · conviction 78 · FACTOR
+  NX (CIK0001423221): CORE-GROWTH · bought 2026-10-09 at 18.56 · last 18.42 (-0.7%) · conviction 70 · FACTOR
+  CARG (CIK0001494259): CORE-STABLE · bought 2026-10-09 at 29.27 · last 33.44 (+14.2%) · conviction 87 · FACTOR
+  BLMN (CIK0001546417): CORE-STABLE · bought 2026-12-01 at 11.25 · last 10.24 (-9.0%) · conviction 74 · FACTOR
+  EVER (CIK0001640428): CORE-GROWTH · bought 2026-10-09 at 20.76 · last 29.59 (+42.5%) · conviction 78 · FACTOR
+  TTD (CIK0001671933): CORE-STABLE · bought 2026-10-09 at 12.35 · last 15.55 (+25.9%) · conviction 72 · FACTOR
+  FTI (CIK0001681459): CORE-STABLE · bought 2026-10-09 at 69.70 · last 62.96 (-9.7%) · conviction 75 · FACTOR
+  CRCT (CIK0001828962): CORE-STABLE · bought 2026-10-09 at 6.41 · last 9.89 (+54.4%) · conviction 78 · FACTOR
+  DAVE (CIK0001841408): CORE-GROWTH · bought 2026-10-09 at 353.75 · last 241.11 (-31.8%) · conviction 87 · FACTOR
+  CCSI (CIK0001866633): CORE-STABLE · bought 2026-10-09 at 36.66 · last 42.96 (+17.2%) · conviction 77 · FACTOR
+  PHIN (CIK0001968915): CORE-STABLE · bought 2026-10-09 at 58.52 · last 69.85 (+19.4%) · conviction 71 · FACTOR
+  SUNC (CIK0002089661): CORE-STABLE · bought 2026-12-01 at 65.47 · last 65.67 (+0.3%) · conviction 75 · FACTOR
 
 CLOSED PAPER POSITIONS
   DKNG (CIK0001883685): 2026-10-09 -> 2026-12-01 · -11.1% · fell to rank 142, outside the top 60

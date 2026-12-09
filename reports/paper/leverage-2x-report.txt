@@ -1,8 +1,8 @@
 ==============================================================================
-LEVERAGED TREND — PAPER TRADING · 2026-12-08 close
+LEVERAGED TREND — PAPER TRADING · 2026-12-09 close
 ==============================================================================
 2.0x the S&P 500 (total return) while above its 10-month average, T-bills otherwise (docs/LEVERAGE_STRATEGY.md)
-started 2026-10-09 · paper value 85,796 (-14.03% since the first signal) · S&P 500 TR -6.77% since the start
+started 2026-10-09 · paper value 85,808 (-14.02% since the first signal) · S&P 500 TR -6.75% since the start
 
 POSITION
   now: RISK-ON: 2.0x the S&P 500 (signal of 2026-11, set 2026-12-01)
