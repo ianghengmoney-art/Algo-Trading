@@ -89,3 +89,4 @@ The weekday margin check of the 2x leveraged trend paper book (docs/LEVERAGE_STR
 | 2026-12-04 | [#90](https://github.com/ianghengmoney-art/Algo-Trading/actions/runs/47431028542) → [#91](https://github.com/ianghengmoney-art/Algo-Trading/actions/runs/47431890079) | passed after fix (SGD book was valued a day late since 12-02: one lagging ETF quote held it back; fixed) | futures US$136,577 · SGD account SGD 3,652 | OK, no email |
 | 2026-12-07 | [#93](https://github.com/ianghengmoney-art/Algo-Trading/actions/runs/47925612447) | passed | futures US$135,258 · SGD account SGD 3,618 | OK, no email |
 | 2026-12-08 | [#94](https://github.com/ianghengmoney-art/Algo-Trading/actions/runs/48167909350) | passed | futures US$135,878 · SGD account SGD 3,632 | OK, no email |
+| 2026-12-09 | [#95](https://github.com/ianghengmoney-art/Algo-Trading/actions/runs/48411819891) | passed | futures US$135,898 · SGD account SGD 3,629 | OK, no email |
