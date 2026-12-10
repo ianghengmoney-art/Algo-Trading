@@ -1004,7 +1004,7 @@
   "CIK0002137679"
  ],
  "last_rebalance": "2026-12-01",
- "ballast_level": 16315.2998046875,
+ "ballast_level": 15840.5703125,
  "benchmark_symbol": "^SP500TR",
  "log": [
   {
@@ -1394,7 +1394,7 @@
     "thesis_invalidation": "falls outside the top 60",
     "peak_price": 36.52000045776367,
     "reclassified_to": null,
-    "last_price": 33.439998626708984,
+    "last_price": 32.2599983215332,
     "missed_marks": 0,
     "dividends": 0.0
    },
@@ -1410,7 +1410,7 @@
     "thesis_invalidation": "falls outside the top 60",
     "peak_price": 382.3900146484375,
     "reclassified_to": null,
-    "last_price": 241.11000061035156,
+    "last_price": 232.89999389648438,
     "missed_marks": 0,
     "dividends": 0.0
    },
@@ -1426,7 +1426,7 @@
     "thesis_invalidation": "falls outside the top 60",
     "peak_price": 18.219999313354492,
     "reclassified_to": null,
-    "last_price": 17.670000076293945,
+    "last_price": 17.260000228881836,
     "missed_marks": 0,
     "dividends": 0.0
    },
@@ -1442,7 +1442,7 @@
     "thesis_invalidation": "falls outside the top 60",
     "peak_price": 191.3699951171875,
     "reclassified_to": null,
-    "last_price": 174.52999877929688,
+    "last_price": 178.24000549316406,
     "missed_marks": 0,
     "dividends": 0.0
    },
@@ -1458,7 +1458,7 @@
     "thesis_invalidation": "falls outside the top 60",
     "peak_price": 135.6199951171875,
     "reclassified_to": null,
-    "last_price": 126.37000274658203,
+    "last_price": 119.97000122070312,
     "missed_marks": 0,
     "dividends": 0.0
    },
@@ -1474,7 +1474,7 @@
     "thesis_invalidation": "falls outside the top 60",
     "peak_price": 9.890000343322754,
     "reclassified_to": null,
-    "last_price": 9.890000343322754,
+    "last_price": 9.65999984741211,
     "missed_marks": 0,
     "dividends": 0.0
    },
@@ -1490,7 +1490,7 @@
     "thesis_invalidation": "falls outside the top 60",
     "peak_price": 22.049999237060547,
     "reclassified_to": null,
-    "last_price": 19.450000762939453,
+    "last_price": 18.610000610351562,
     "missed_marks": 0,
     "dividends": 0.0
    },
@@ -1506,7 +1506,7 @@
     "thesis_invalidation": "falls outside the top 60",
     "peak_price": 510.70001220703125,
     "reclassified_to": null,
-    "last_price": 476.04998779296875,
+    "last_price": 477.1300048828125,
     "missed_marks": 0,
     "dividends": 0.0
    },
@@ -1522,7 +1522,7 @@
     "thesis_invalidation": "falls outside the top 60",
     "peak_price": 30.600000381469727,
     "reclassified_to": null,
-    "last_price": 29.59000015258789,
+    "last_price": 29.030000686645508,
     "missed_marks": 0,
     "dividends": 0.0
    },
@@ -1538,7 +1538,7 @@
     "thesis_invalidation": "falls outside the top 60",
     "peak_price": 823.27001953125,
     "reclassified_to": null,
-    "last_price": 643.1699829101562,
+    "last_price": 624.1099853515625,
     "missed_marks": 0,
     "dividends": 0.0
    },
@@ -1554,7 +1554,7 @@
     "thesis_invalidation": "falls outside the top 60",
     "peak_price": 44.689998626708984,
     "reclassified_to": null,
-    "last_price": 42.959999084472656,
+    "last_price": 40.86000061035156,
     "missed_marks": 0,
     "dividends": 0.0
    },
@@ -1570,7 +1570,7 @@
     "thesis_invalidation": "falls outside the top 60",
     "peak_price": 459.7799987792969,
     "reclassified_to": null,
-    "last_price": 347.55999755859375,
+    "last_price": 345.04998779296875,
     "missed_marks": 0,
     "dividends": 0.0
    },
@@ -1586,7 +1586,7 @@
     "thesis_invalidation": "falls outside the top 60",
     "peak_price": 88.4800033569336,
     "reclassified_to": null,
-    "last_price": 77.86000061035156,
+    "last_price": 76.08000183105469,
     "missed_marks": 0,
     "dividends": 0.0
    },
@@ -1602,7 +1602,7 @@
     "thesis_invalidation": "falls outside the top 60",
     "peak_price": 71.4000015258789,
     "reclassified_to": null,
-    "last_price": 62.959999084472656,
+    "last_price": 60.380001068115234,
     "missed_marks": 0,
     "dividends": 0.0
    },
@@ -1618,7 +1618,7 @@
     "thesis_invalidation": "falls outside the top 60",
     "peak_price": 22.920000076293945,
     "reclassified_to": null,
-    "last_price": 19.020000457763672,
+    "last_price": 18.860000610351562,
     "missed_marks": 0,
     "dividends": 0.0
    },
@@ -1634,7 +1634,7 @@
     "thesis_invalidation": "falls outside the top 60",
     "peak_price": 169.50999450683594,
     "reclassified_to": null,
-    "last_price": 162.0,
+    "last_price": 156.42999267578125,
     "missed_marks": 0,
     "dividends": 0.0
    },
@@ -1650,7 +1650,7 @@
     "thesis_invalidation": "falls outside the top 60",
     "peak_price": 75.77999877929688,
     "reclassified_to": null,
-    "last_price": 65.0,
+    "last_price": 62.810001373291016,
     "missed_marks": 0,
     "dividends": 0.0
    },
@@ -1666,7 +1666,7 @@
     "thesis_invalidation": "falls outside the top 60",
     "peak_price": 15.979999542236328,
     "reclassified_to": null,
-    "last_price": 15.550000190734863,
+    "last_price": 14.539999961853027,
     "missed_marks": 0,
     "dividends": 0.0
    },
@@ -1682,7 +1682,7 @@
     "thesis_invalidation": "falls outside the top 60",
     "peak_price": 75.18000030517578,
     "reclassified_to": null,
-    "last_price": 69.8499984741211,
+    "last_price": 68.05999755859375,
     "missed_marks": 0,
     "dividends": 0.0
    },
@@ -1698,7 +1698,7 @@
     "thesis_invalidation": "falls outside the top 60",
     "peak_price": 110.55000305175781,
     "reclassified_to": null,
-    "last_price": 66.94999694824219,
+    "last_price": 61.02000045776367,
     "missed_marks": 0,
     "dividends": 0.0
    },
@@ -1714,7 +1714,7 @@
     "thesis_invalidation": "falls outside the top 60",
     "peak_price": 131.17999267578125,
     "reclassified_to": null,
-    "last_price": 101.97000122070312,
+    "last_price": 100.87999725341797,
     "missed_marks": 0,
     "dividends": 0.0
    },
@@ -1730,7 +1730,7 @@
     "thesis_invalidation": "falls outside the top 60",
     "peak_price": 7.119999885559082,
     "reclassified_to": null,
-    "last_price": 4.519999980926514,
+    "last_price": 4.400000095367432,
     "missed_marks": 0,
     "dividends": 0.0
    },
@@ -1746,7 +1746,7 @@
     "thesis_invalidation": "falls outside the top 60",
     "peak_price": 234.44000244140625,
     "reclassified_to": null,
-    "last_price": 185.69000244140625,
+    "last_price": 181.69000244140625,
     "missed_marks": 0,
     "dividends": 0.0
    },
@@ -1762,7 +1762,7 @@
     "thesis_invalidation": "falls outside the top 60",
     "peak_price": 173.6199951171875,
     "reclassified_to": null,
-    "last_price": 163.14999389648438,
+    "last_price": 161.42999267578125,
     "missed_marks": 0,
     "dividends": 0.0
    },
@@ -1778,7 +1778,7 @@
     "thesis_invalidation": "falls outside the top 60",
     "peak_price": 22.579999923706055,
     "reclassified_to": null,
-    "last_price": 18.420000076293945,
+    "last_price": 16.8700008392334,
     "missed_marks": 0,
     "dividends": 0.0
    },
@@ -1794,7 +1794,7 @@
     "thesis_invalidation": "falls outside the top 60",
     "peak_price": 61.781721221923824,
     "reclassified_to": null,
-    "last_price": 49.4900016784668,
+    "last_price": 48.560001373291016,
     "missed_marks": 0,
     "dividends": 0.0
    },
@@ -1810,7 +1810,7 @@
     "thesis_invalidation": "falls outside the top 60",
     "peak_price": 250.2899932861328,
     "reclassified_to": null,
-    "last_price": 174.77000427246094,
+    "last_price": 169.4199981689453,
     "missed_marks": 0,
     "dividends": 0.0
    },
@@ -1824,9 +1824,9 @@
     "intended_weight": 0.03333333333333333,
     "anchor_mode": "FACTOR",
     "thesis_invalidation": "falls outside the top 60",
-    "peak_price": 66.5199966430664,
+    "peak_price": 66.62999725341797,
     "reclassified_to": null,
-    "last_price": 65.66999816894531,
+    "last_price": 66.62999725341797,
     "missed_marks": 0,
     "dividends": 0.0
    },
@@ -1842,7 +1842,7 @@
     "thesis_invalidation": "falls outside the top 60",
     "peak_price": 11.420000076293945,
     "reclassified_to": null,
-    "last_price": 10.239999771118164,
+    "last_price": 10.09000015258789,
     "missed_marks": 0,
     "dividends": 0.0
    },
@@ -1858,7 +1858,7 @@
     "thesis_invalidation": "falls outside the top 60",
     "peak_price": 57.006950763702385,
     "reclassified_to": null,
-    "last_price": 54.400001525878906,
+    "last_price": 50.220001220703125,
     "missed_marks": 0,
     "dividends": 0.0
    }
@@ -2821,6 +2821,17 @@
     "core_picks": 86126.56844221454,
     "growth_picks": 13422.735938597816,
     "benchmark_level": 16315.2998046875
+   },
+   {
+    "as_of": "2026-12-10",
+    "total_value": 96697.32401738959,
+    "cash": 0.0,
+    "invested": 96697.32401738959,
+    "position_count": 30,
+    "ballast": 0.0,
+    "core_picks": 83753.3058970476,
+    "growth_picks": 12944.018120341978,
+    "benchmark_level": 15840.5703125
    }
   ],
   "drawdowns": {
@@ -2828,12 +2839,12 @@
    "CIK0001841408": -0.4059206844671367,
    "CIK0000837465": -0.08433736324102625,
    "CIK0001018840": -0.19551112083830324,
-   "CIK0001116132": -0.11502727500204768,
+   "CIK0001116132": -0.11539591844817143,
    "CIK0001828962": -0.10895522982911154,
    "CIK0001345016": -0.1750566365787095,
    "CIK0000860730": -0.10530643723089461,
    "CIK0001640428": -0.10751636844814061,
-   "CIK0000814547": -0.21876180639207332,
+   "CIK0000814547": -0.24191338133882778,
    "CIK0001866633": -0.13716709424453588,
    "CIK0001035002": -0.2974901020976205,
    "CIK0001093557": -0.19145571653144355,
@@ -2842,18 +2853,18 @@
    "CIK0000874499": -0.11509642581015567,
    "CIK0000937098": -0.18646077436040143,
    "CIK0001671933": -0.16270334807728992,
-   "CIK0001968915": -0.0883213535873224,
-   "CIK0000357294": -0.4334690245210321,
+   "CIK0001968915": -0.09470607498909323,
+   "CIK0000357294": -0.4480325755468768,
    "CIK0001159036": -0.3036285746722234,
    "CIK0001286139": -0.3960673792346254,
    "CIK0000749251": -0.2650571521179673,
    "CIK0001283699": -0.14544625665308952,
-   "CIK0001423221": -0.21966337915109135,
+   "CIK0001423221": -0.2528786139843119,
    "CIK0000908255": -0.2400664818920778,
-   "CIK0001108524": -0.30172995740719455,
+   "CIK0001108524": -0.32310518712882186,
    "CIK0002089661": -0.014581984970826078,
-   "CIK0001546417": -0.10332752165433601,
-   "CIK0001262976": -0.06502630779196383
+   "CIK0001546417": -0.1164623393012858,
+   "CIK0001262976": -0.11905477230542671
   }
  }
 }
