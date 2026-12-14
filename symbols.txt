@@ -1,4 +1,4 @@
-# Screened by GCFP v4 on 2026-12-07 — 124 names.
+# Screened by GCFP v4 on 2026-12-14 — 124 names.
 #
 # SURVIVORSHIP WARNING. Every ticker here exists today. A
 # backtest over this list cannot lose money in a company that
