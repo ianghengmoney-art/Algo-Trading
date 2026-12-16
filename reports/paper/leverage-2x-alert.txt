@@ -1,9 +1,9 @@
 OK
 
-LEVERAGED TREND — PAPER TRADING · 2026-12-15 close
+LEVERAGED TREND — PAPER TRADING · 2026-12-16 close
 ==============================================================================
 2.0x the S&P 500 (total return) while above its 10-month average, T-bills otherwise (docs/LEVERAGE_STRATEGY.md)
-started 2026-10-09 · paper value 76,963 (-22.88% since the first signal) · S&P 500 TR -11.41% since the start
+started 2026-10-09 · paper value 78,909 (-20.93% since the first signal) · S&P 500 TR -10.37% since the start
 
 POSITION
   now: RISK-ON: 2.0x the S&P 500 (signal of 2026-11, set 2026-12-01)
@@ -11,8 +11,8 @@ POSITION
   next signal: the last trading day of this month
 
 MARGIN (maintenance 25% of exposure assumed; set yours in scripts/leverage_config.json)
-  index since the rebalance: -6.8% · a margin call comes at -33.3% · 20% of that distance used
-  equity is 46% of exposure (call below 25%)
+  index since the rebalance: -5.7% · a margin call comes at -33.3% · 17% of that distance used
+  equity is 47% of exposure (call below 25%)
   status: OK
 
 Simulated only. Nothing here places an order.

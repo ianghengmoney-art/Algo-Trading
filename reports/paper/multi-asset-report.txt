@@ -1,15 +1,15 @@
 ==============================================================================
-MULTI-ASSET TREND (MA) — PAPER TRADING · 2026-12-15 close
+MULTI-ASSET TREND (MA) — PAPER TRADING · 2026-12-16 close
 ==============================================================================
 3.82x total across 4 sleeves, each in its market while above its 10-month average, else T-bills (docs/LEVERAGE_STRATEGY.md)
-started 2026-10-10 · paper value 129,419 (-13.64% since the first signal)
+started 2026-10-10 · paper value 130,869 (-12.67% since the first signal)
 
 SLEEVES (signal of 2026-11, set 2026-12-01)
-  US stocks    (^SP500TR) IN  · month-end 16,500.53 vs average 16,433.80 (+0.4%) · exposure 132,211 · since rebalance -6.8%
-  Intl stocks  (EFA     ) OUT · month-end 100.43 vs average 102.78 (-2.3%) · exposure 0 · since rebalance -5.1%
-  Treasuries   (IEF     ) OUT · month-end 91.32 vs average 91.86 (-0.6%) · exposure 0 · since rebalance +1.8%
-  Gold         (GLD     ) OUT · month-end 332.15 vs average 397.19 (-16.4%) · exposure 0 · since rebalance +2.6%
-  gross exposure 123,181 = 0.95x of equity
+  US stocks    (^SP500TR) IN  · month-end 16,500.53 vs average 16,433.80 (+0.4%) · exposure 132,211 · since rebalance -5.7%
+  Intl stocks  (EFA     ) OUT · month-end 99.81 vs average 102.15 (-2.3%) · exposure 0 · since rebalance -4.7%
+  Treasuries   (IEF     ) OUT · month-end 91.32 vs average 91.86 (-0.6%) · exposure 0 · since rebalance +1.4%
+  Gold         (GLD     ) OUT · month-end 332.15 vs average 397.19 (-16.4%) · exposure 0 · since rebalance +1.4%
+  gross exposure 124,631 = 0.95x of equity
   next signals: the last trading day of this month
 
 MARGIN (futures; a call below 8% of gross exposure; set in scripts/leverage_config.json)
@@ -22,18 +22,18 @@ Simulated only. Nothing here places an order.
 ==============================================================================
 ETF VERSION — PAPER ACCOUNT, SGD 4,000 (started 2026-10-09)
 ==============================================================================
-value SGD 3,507 (-12.32%) · US$2,698 (-13.63% in US$) · exposure 0.73x
+value SGD 3,546 (-11.34%) · US$2,719 (-12.95% in US$) · exposure 0.74x
 orders 3 · commissions US$3
 
   ETF    sleeve             US$   share    shares     price
-  SGOV   T-bills          2,044     76%     20.33    100.57
-  UPRO   US stocks          654     24%      6.39    102.36
+  SGOV   T-bills          2,045     75%     20.33    100.58
+  UPRO   US stocks          675     25%      6.39    105.66
   Simulated only. Nothing here places an order.
 ==============================================================================
 
 FUTURES CONTRACT TICKET — US$138,440 account at 3.82x
   sleeve       instrument                               target    qty     actual  off by
-  US stocks    Micro E-mini S&P 500 (MES)              132,211      4    139,270     +5%
+  US stocks    Micro E-mini S&P 500 (MES)              132,211      4    140,790     +6%
   Treasuries   10-year T-note (ZN)                           0      0          0     +0%
   Gold         Micro gold (MGC)                              0      0          0     +0%
   Intl stocks  EFA shares (EAFE futures too large)           0      0          0     +0%

@@ -12,7 +12,7 @@
   },
   "price_at": {
     "US stocks": 16635.779296875,
-    "Intl stocks": 101.0,
+    "Intl stocks": 100.37761688232422,
     "Treasuries": 90.5199966430664,
     "Gold": 330.6199951171875
   },
@@ -520,6 +520,16 @@
         "Intl stocks": 95.82,
         "Treasuries": 92.17,
         "Gold": 339.13
+      }
+    },
+    {
+      "date": "2026-12-16",
+      "value": 130868.75,
+      "prices": {
+        "US stocks": 15682.04,
+        "Intl stocks": 95.67,
+        "Treasuries": 91.79,
+        "Gold": 335.09
       }
     }
   ]
