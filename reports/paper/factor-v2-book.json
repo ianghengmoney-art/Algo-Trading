@@ -2920,6 +2920,17 @@
     "core_picks": 83550.54905705946,
     "growth_picks": 12730.056487836355,
     "benchmark_level": 16418.55078125
+   },
+   {
+    "as_of": "2026-12-21",
+    "total_value": 96280.6055448958,
+    "cash": 0.0,
+    "invested": 96280.6055448958,
+    "position_count": 30,
+    "ballast": 0.0,
+    "core_picks": 83550.54905705946,
+    "growth_picks": 12730.056487836355,
+    "benchmark_level": 16418.55078125
    }
   ],
   "drawdowns": {
