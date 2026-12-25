@@ -23,7 +23,7 @@ Simulated only. Nothing here places an order.
 ==============================================================================
 ETF VERSION — PAPER ACCOUNT, SGD 4,000 (started 2026-10-09)
 ==============================================================================
-value SGD 3,715 (-7.14%) · US$2,860 (-8.44% in US$) · exposure 0.85x
+value SGD 3,715 (-7.13%) · US$2,860 (-8.44% in US$) · exposure 0.85x
 orders 3 · commissions US$3
 
   ETF    sleeve             US$   share    shares     price
