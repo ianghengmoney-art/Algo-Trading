@@ -1,0 +1,381 @@
+==============================================================================
+GCFP v4 · 2026-12-28
+==============================================================================
+BASE CURRENCY: SGD
+FX RATES USED: none — no foreign-currency positions priced
+
+BUCKET UTILISATION:
+  BALLAST: 100.0% of portfolio (target 45%-55%, headroom 0.0%) — AT CAP
+  CORE-PICKS: 0.0% of portfolio (target 30%-40%, headroom 40.0%) — BELOW TARGET by 30.0%
+  GROWTH-PICKS: 0.0% of portfolio (target 0%-15%, headroom 15.0%)
+
+SINGLE-ANCHOR POSITIONS: none held (cap 20% of positions)
+
+FX EXPOSURE (base SGD):
+  by trading currency:
+    USD: 100.0%
+  by underlying exposure:
+    USD: 100.0%
+  CONCENTRATION: USD 100% — a real exposure that no equity-level diversification addresses.
+  K6: this module measures and reports FX exposure. It does not hedge, forecast, or gate on it. A 10% adverse move is a real 10% base-currency loss unrelated to business quality.
+
+MODULE I — EXPECTATION STATEMENT (printed verbatim, every report):
+  "Value and quality factors have historically delivered roughly 2-5%/year of excess return, arriving unevenly, with underperformance stretches lasting 5-10 years. Growth-classified positions are expected to produce total losses on roughly a third of holdings and sleeve drawdowns of 40-60% in adverse markets. Neither anchor in this system is a discovered truth: own-history assumes the past multiple range still applies, peer comparison assumes peers are fairly priced. Agreement between them raises confidence. It does not eliminate the possibility that both are wrong in the same direction at once."
+  Minimum evaluation horizon: 5 years.
+==============================================================================
+
+NEW PASSERS: 3
+------------------------------------------------------------------------------
+EVR · CORE-GROWTH
+  tags considered: CORE-GROWTH
+  conviction: 63.3 (standard)
+    health margin: 18.2/25 — margin above each A-gate threshold, not the pass itself
+    valuation excess: 30.0/30 — discount 75.6% vs gate 45% = +30.6pp excess · IMPLAUSIBLE — a 76% discount on a company that cleared every health gate is more often a broken model than a mispriced market. Check the valuation before the thesis
+    anchor conservatism: 0.4/15 — conservative anchor implies 2.3% discount · halved for SINGLE-ANCHOR MODE (one anchor cannot corroborate itself)
+    business quality: 13.0/20 — return spread + margin stability + share count trend
+    momentum tiebreaker: 1.7/10 — 12-1 return -18.0%, rank 8 of 43 passers
+  fair value: 1,146.08 USD via B2 three-phase scenario-weighted DCF
+    bear (30%): 405.38 [g1=9.8%, TV 42%]
+    base (50%): 1,370.67 [g1=39.1%, TV 51%]
+    bull (20%): 1,695.64 [g1=44.9%, TV 52%]
+  C1: current=15 · reference=15.4 · implied_discount=+2.3% · flags=POSSIBLE RE-RATING — multiple stepped up from 10.0 to 24.5 (2.6 pooled sd); the own-history anchor may be anchored to a business that no longer exists
+  C2: NOT COMPUTABLE — only 0 genuine peers after exclusions (minimum 4) — routed to C5
+  ANCHOR MODE: SINGLE (C1 only)
+  PEGY n/a
+  TAM flag · TAM NOT COMPUTABLE — no cited source and no industry aggregate; the ceiling test did not run
+  round-trip cost: 75.6% gross → 75.4% net of 0.20% costs
+  EVR: 10.0% of GROWTH sleeve = 1.50% of portfolio = 1,500 base currency
+  yield: n/a (not a dividend payer)
+  FLAG: TAM NOT COMPUTABLE — no cited source and no industry aggregate; the ceiling test did not run
+  FLAG: ANCHOR MODE: SINGLE (C1 only) — reason: only 0 genuine peers after exclusions (minimum 4) — routed to C5. Buy threshold +10%, conviction capped at 70, counts against the 20% portfolio cap.
+------------------------------------------------------------------------------
+SPSC · CORE-STABLE
+  tags considered: CORE-STABLE
+  conviction: 66.5 (standard)
+    health margin: 18.5/25 — margin above each A-gate threshold, not the pass itself
+    valuation excess: 27.5/30 — discount 57.9% vs gate 35% = +22.9pp excess
+    anchor conservatism: 7.5/15 — conservative anchor implies 60.3% discount · halved for SINGLE-ANCHOR MODE (one anchor cannot corroborate itself)
+    business quality: 9.8/20 — return spread + margin stability + share count trend
+    momentum tiebreaker: 3.1/10 — 12-1 return -12.4%, rank 14 of 43 passers
+  fair value: 180.88 USD via B1 two-stage DCF
+    terminal value 63% of EV
+    at half year-1 growth: 105.47 USD
+  C1: current=33.2 · reference=83.6 · implied_discount=+60.3%
+  C2: NOT COMPUTABLE — only 3 genuine peers after exclusions (minimum 4) — routed to C5
+  ANCHOR MODE: SINGLE (C1 only)
+  PEGY n/a
+  round-trip cost: 57.9% gross → 57.7% net of 0.20% costs
+  ** NEAR CLASSIFICATION BOUNDARY — 1 threshold(s) within 10% **
+    Rule of 40: 38.1 is 1.904 below the 40 threshold
+      → would become CORE-GROWTH: gate moves 25% → 35%, anchor trailing_pe, GROWTH sizing
+  SPSC: 4.0% of CORE sleeve = 1.40% of portfolio = 1,400 base currency
+  yield: n/a (not a dividend payer)
+  FLAG: DEBT-FREE — cost of equity is the whole discount rate
+  FLAG: ANCHOR MODE: SINGLE (C1 only) — reason: only 3 genuine peers after exclusions (minimum 4) — routed to C5. Buy threshold +10%, conviction capped at 70, counts against the 20% portfolio cap.
+------------------------------------------------------------------------------
+VIRT · CORE-STABLE
+  tags considered: CORE-STABLE
+  conviction: 60.7 (standard)
+    health margin: 17.5/25 — margin above each A-gate threshold, not the pass itself
+    valuation excess: 17.3/30 — discount 49.4% vs gate 35% = +14.4pp excess
+    anchor conservatism: 5.0/15 — conservative anchor implies 26.9% discount · halved for SINGLE-ANCHOR MODE (one anchor cannot corroborate itself)
+    business quality: 11.0/20 — return spread + margin stability + share count trend
+    momentum tiebreaker: 9.8/10 — 12-1 return +70.4%, rank 42 of 43 passers
+  fair value: 103.40 USD via B1 two-stage DCF
+    terminal value 54% of EV
+    at half year-1 growth: 96.99 USD
+  C1: current=29.1 · reference=39.8 · implied_discount=+26.9% · flags=REDUCED CONFIDENCE — 6.5-year window (shorter listing history)
+  C2: NOT COMPUTABLE — only 1 genuine peers after exclusions (minimum 4) — routed to C5
+  ANCHOR MODE: SINGLE (C1 only)
+  PEGY n/a
+  round-trip cost: 49.4% gross → 49.2% net of 0.20% costs
+  ** NEAR CLASSIFICATION BOUNDARY — 2 threshold(s) within 10% **
+    revenue growth YoY: 0.194 is 0.006027 below the 0.2 threshold
+      → would become CORE-GROWTH: gate moves 25% → 35%, anchor trailing_pe, GROWTH sizing
+    revenue 2-year CAGR: 0.1638 is 0.01375 above the 0.15 threshold
+      → would become CORE-GROWTH: gate moves 25% → 35%, anchor trailing_pe, GROWTH sizing
+  VIRT: 4.0% of CORE sleeve = 1.40% of portfolio = 1,400 base currency
+  yield: n/a (not a dividend payer)
+  FLAG: ANCHOR MODE: SINGLE (C1 only) — reason: only 1 genuine peers after exclusions (minimum 4) — routed to C5. Buy threshold +10%, conviction capped at 70, counts against the 20% portfolio cap.
+------------------------------------------------------------------------------
+DID NOT REACH A VERDICT: 98
+  AGRO: stopped at Module A
+    A1: NOT_COMPUTABLE · reason=neither current ratio nor four quarters of operating cash flow available; A2: NOT_COMPUTABLE · reason=leverage not computable — missing cash and equivalents; TTM EBITDA (fewer than 4 quarters carry it) · grouping=Agricultural Production-Crops · level=industry · debt_basis=tagged; A3: NOT_COMPUTABLE · reason=only 3 trailing quarters available, need 4; A4: NOT_COMPUTABLE · branch=share_count_growth · reason=share count history unavailable; dilution flag cannot be enforced · other_flags_hit=[] · checked=['restatement', 'auditor_change', 'going_concern', 'negative_equity_with_negative_ocf', 'delayed_filing', 'share_count_growth']; A5: FAIL · value=12.88 · threshold=12 · reason=latest financials 12.9 months old (limit 12) · gap_count=1 · missing_fields=['stale_financials'] · growth_routed=False · source_capability_gaps=["corporate_actions unavailable: corporate_actions: neither the price feed nor the filings reported any action; an empty list must not be read as 'none occurred'"]; A6: FAIL · value=0 · reason=could not be classified — these inputs were unavailable: TTM profitability, 5yr positive-FCF count, Rule of 40. This is a data gap, not a judgement about the company · considered=[]
+  AII: stopped at Module B
+    DataUnavailable: sector_price_to_book: B5 values against the sector multiple
+  ALMR: stopped at Module A
+    A2: NOT_COMPUTABLE · reason=leverage not computable — missing total debt (no debt tag resolved, and a zero could not be safely inferred); TTM EBITDA is not positive (-44,195,000); the ratio has no meaning against a negative denominator · grouping=Manufacturing · level=sector · debt_basis=None; A4: NOT_COMPUTABLE · branch=share_count_growth · reason=share count history unavailable; dilution flag cannot be enforced · other_flags_hit=[] · checked=['restatement', 'auditor_change', 'going_concern', 'negative_equity_with_negative_ocf', 'delayed_filing', 'share_count_growth']; A5: FAIL · value=1.774 · threshold=12 · reason=no annual financials; annual unavailable: financials: no revenue or net-income facts for ALMR (annual) · gap_count=2 · missing_fields=['annual_financials', 'annual'] · growth_routed=False · source_capability_gaps=["corporate_actions unavailable: corporate_actions: neither the price feed nor the filings reported any action; an empty list must not be read as 'none occurred'"]; A6: FAIL · value=0 · reason=could not be classified — these inputs were unavailable: annual revenue, revenue growth, 2yr revenue CAGR, 3yr profitability, 5yr positive-FCF count, Rule of 40. This is a data gap, not a judgement about the company · considered=[]
+  AMCX: stopped at Module A
+    A2: FAIL · value=46.03 · threshold=3.8 · branch=sector · group=Transportation & Utilities · group_median=2.533226495726496 · debt_basis=tagged · debt_plausibility=not questioned · taxonomy=VENDOR-SUBSTITUTE; A6: FAIL · value=0 · reason=satisfied no classification's criteria · considered=[]
+  AMRC: stopped at Module A
+    A2: NOT_COMPUTABLE · reason=leverage not computable — missing TTM EBITDA (fewer than 4 quarters carry it) · grouping=Construction - Special Trade Contractors · level=industry · debt_basis=summed; A3: NOT_COMPUTABLE · reason=TTM operating cash flow not computable; A6: FAIL · value=0 · reason=could not be classified — these inputs were unavailable: annual revenue, revenue growth, 2yr revenue CAGR, 5yr positive-FCF count, Rule of 40. This is a data gap, not a judgement about the company · considered=[]
+  ARES: stopped at Module A
+    A1: FAIL · value=-514,876,000 · threshold=1 · branch=operating_cash_flow · reason=neither branch satisfied · current_ratio=None · ttm_ocf=-514876000.0; A3: FAIL · value=-1.553 · threshold=0.8 · branch=profitable · reason=GAAP profit not backed by operating cash — the unrealised-gains pattern · ttm_ocf=-514876000.0 · ttm_net_income=331553000.0; A6: FAIL · value=0 · reason=could not be classified — these inputs were unavailable: 5yr positive-FCF count, Rule of 40. This is a data gap, not a judgement about the company · considered=[]
+  ASH: stopped at Module A
+    A2: NOT_COMPUTABLE · value=3.072 · reason=no grouping reached 8 computable members; finest available was 'Wholesale-Chemicals & Allied Products' at industry with 1 · group=Wholesale-Chemicals & Allied Products · group_median=3.0724137931034483; A6: FAIL · value=0 · reason=satisfied no classification's criteria · considered=[]
+  AXS: stopped at Module B
+    DataUnavailable: sector_price_to_book: B5 values against the sector multiple
+  BFAM: stopped at Module A
+    A2: FAIL · value=8.005 · threshold=1.725 · branch=sector · group=Services · group_median=1.1496867491464615 · debt_basis=tagged · debt_plausibility=not questioned · taxonomy=VENDOR-SUBSTITUTE
+  BURL: stopped at Module A
+    A2: NOT_COMPUTABLE · value=0.669 · reason=no grouping reached 8 computable members; finest available was 'Retail-Department Stores' at industry with 1 · group=Retail-Department Stores · group_median=0.6689781629376674
+  CAC: stopped at Module B
+    DataUnavailable: sector_price_to_book: B3 values against the sector multiple
+  COF: stopped at Module B
+    DataUnavailable: sector_price_to_book: B3 values against the sector multiple
+  CQP: stopped at Module A
+    A6: FAIL · value=0 · reason=satisfied no classification's criteria · considered=[]
+  CRCT: stopped at Module A
+    A6: FAIL · value=0 · reason=could not be classified — these inputs were unavailable: 5yr positive-FCF count, Rule of 40. This is a data gap, not a judgement about the company · considered=[]
+  CRM: stopped at Module A
+    A2: FAIL · value=3.034 · threshold=1.725 · branch=sector · group=Services · group_median=1.1496867491464615 · debt_basis=summed · debt_plausibility=not questioned · taxonomy=VENDOR-SUBSTITUTE
+  CYPH: stopped at Module A
+    A3: FAIL · value=-0.05069 · threshold=0.8 · branch=profitable · reason=GAAP profit not backed by operating cash — the unrealised-gains pattern · ttm_ocf=-15643000.0 · ttm_net_income=308609000.0; A6: FAIL · value=0 · reason=could not be classified — these inputs were unavailable: annual revenue, revenue growth, 2yr revenue CAGR, 5yr positive-FCF count, Rule of 40. This is a data gap, not a judgement about the company · considered=[]
+  DK: stopped at Module A
+    A6: FAIL · value=0 · reason=satisfied no classification's criteria · considered=[]
+  DLB: stopped at Module A
+    A2: NOT_COMPUTABLE · reason=leverage not computable — missing total debt (no debt tag resolved, and a zero could not be safely inferred) · grouping=Finance, Insurance & Real Estate · level=sector · debt_basis=None
+  DUOL: stopped at Module C5
+    both anchors uncomputable — automatic FAIL; no valuation is possible
+  DVA: stopped at Module A
+    A2: FAIL · value=1.863 · threshold=1.725 · branch=sector · group=Services · group_median=1.1496867491464615 · debt_basis=summed · debt_plausibility=not questioned · taxonomy=VENDOR-SUBSTITUTE
+  EE: stopped at Module A
+    A6: FAIL · value=0 · reason=satisfied no classification's criteria · considered=[]
+  EFSC: stopped at Module B
+    DataUnavailable: sector_price_to_book: B3 values against the sector multiple
+  EOLS: stopped at Module A
+    A2: NOT_COMPUTABLE · reason=leverage not computable — missing TTM EBITDA is not positive (-6,279,000); the ratio has no meaning against a negative denominator · grouping=Manufacturing · level=sector · debt_basis=summed; A4: FAIL · value=1 · threshold=0 · reason=negative shareholder equity with negative operating cash flow · share_count_cagr=0.02298553169546591 · checked=['restatement', 'auditor_change', 'going_concern', 'negative_equity_with_negative_ocf', 'delayed_filing', 'share_count_growth']
+  FBTC: stopped at Module A
+    A6: FAIL · value=0 · reason=could not be classified — these inputs were unavailable: annual revenue, revenue growth, 2yr revenue CAGR, 5yr positive-FCF count, Rule of 40. This is a data gap, not a judgement about the company · considered=[]
+  FCX: stopped at Module A
+    A2: NOT_COMPUTABLE · value=0.5417 · reason=no grouping reached 8 computable members; finest available was 'Metal Mining' at industry with 1 · group=Metal Mining · group_median=0.5417290819601969
+  FISV: stopped at Module A
+    A2: FAIL · value=809.8 · threshold=1.725 · branch=sector · group=Services · group_median=1.1496867491464615 · debt_basis=tagged · debt_plausibility=not questioned · taxonomy=VENDOR-SUBSTITUTE
+  FLG: stopped at Module B
+    DataUnavailable: sector_price_to_book: B3 values against the sector multiple
+  FRST: stopped at Module B
+    DataUnavailable: sector_price_to_book: B3 values against the sector multiple
+  FWRD: stopped at Module A
+    A2: FAIL · value=100.5 · threshold=3.8 · branch=sector · group=Transportation & Utilities · group_median=2.533226495726496 · debt_basis=summed · debt_plausibility=not questioned · taxonomy=VENDOR-SUBSTITUTE
+  G: stopped at Module A
+    A3: FAIL · value=0.7285 · threshold=0.8 · branch=profitable · reason=GAAP profit not backed by operating cash — the unrealised-gains pattern · ttm_ocf=428716000.0 · ttm_net_income=588480000.0
+  GDYN: stopped at Module A
+    A6: FAIL · value=0 · reason=satisfied no classification's criteria · considered=[]
+  GRND: stopped at Module A
+    A2: FAIL · value=2.882 · threshold=1.725 · branch=sector · group=Services · group_median=1.1496867491464615 · debt_basis=summed · debt_plausibility=not questioned · taxonomy=VENDOR-SUBSTITUTE
+  GWW: stopped at Module A
+    A2: NOT_COMPUTABLE · value=0.6309 · reason=no grouping reached 8 computable members; finest available was 'Wholesale-Durable Goods' at industry with 1 · group=Wholesale-Durable Goods · group_median=0.6309278350515464
+  H: stopped at Module A
+    A2: FAIL · value=4.379 · threshold=1.725 · branch=sector · group=Services · group_median=1.1496867491464615 · debt_basis=summed · debt_plausibility=not questioned · taxonomy=VENDOR-SUBSTITUTE; A6: FAIL · value=0 · reason=satisfied no classification's criteria · considered=[]
+  HAPN: stopped at Module B
+    DataUnavailable: sector_price_to_book: B3 values against the sector multiple
+  HBAN: stopped at Module B
+    DataUnavailable: sector_price_to_book: B3 values against the sector multiple
+  HLF: stopped at Module A
+    A2: NOT_COMPUTABLE · value=2.43 · reason=no grouping reached 8 computable members; finest available was "Wholesale-Drugs, Proprietaries & Druggists' Sundries" at industry with 1 · group=Wholesale-Drugs, Proprietaries & Druggists' Sundries · group_median=2.4296675191815855
+  HNI: stopped at Module A
+    A2: FAIL · value=3.074 · threshold=2.164 · branch=sector · group=Manufacturing · group_median=1.4429640520502032 · debt_basis=summed · debt_plausibility=not questioned · taxonomy=VENDOR-SUBSTITUTE
+  HOG: stopped at Module A
+    A2: NOT_COMPUTABLE · reason=leverage not computable — missing TTM EBITDA is not positive (-52,740,000); the ratio has no meaning against a negative denominator · grouping=Manufacturing · level=sector · debt_basis=tagged
+  HOOD: stopped at Module A
+    A6: FAIL · value=0 · reason=could not be classified — these inputs were unavailable: 5yr positive-FCF count, Rule of 40. This is a data gap, not a judgement about the company · considered=[]
+  HPK: stopped at Module A
+    A2: NOT_COMPUTABLE · value=1.71 · reason=no grouping reached 8 computable members; finest available was 'Drilling Oil & Gas Wells' at industry with 3 · group=Drilling Oil & Gas Wells · group_median=1.244608876560333; A3: FAIL · value=0.02037 · threshold=0.8 · branch=profitable · reason=GAAP profit not backed by operating cash — the unrealised-gains pattern · ttm_ocf=383229000.0 · ttm_net_income=18817973000.0
+  IBOC: stopped at Module B
+    DataUnavailable: sector_price_to_book: B3 values against the sector multiple
+  ICE: stopped at Module A
+    A2: FAIL · value=3.079 · threshold=-0.9075 · branch=sector · group=Finance, Insurance & Real Estate · group_median=-0.6050229168114349 · debt_basis=tagged · debt_plausibility=not questioned · taxonomy=VENDOR-SUBSTITUTE
+  IMVT: stopped at Module A
+    A2: NOT_COMPUTABLE · reason=leverage not computable — missing total debt (no debt tag resolved, and a zero could not be safely inferred); TTM EBITDA (fewer than 4 quarters carry it) · grouping=Manufacturing · level=sector · debt_basis=None; A3: FAIL · value=21.94 · threshold=24 · branch=pre_profit_runway · ttm_ocf=-395004000.0; A4: FAIL · value=1 · threshold=0 · reason=share count +18.8%/yr · share_count_cagr=0.1878546688870757 · checked=['restatement', 'auditor_change', 'going_concern', 'negative_equity_with_negative_ocf', 'delayed_filing', 'share_count_growth']; A6: FAIL · value=0 · reason=could not be classified — these inputs were unavailable: annual revenue, revenue growth, 2yr revenue CAGR, Rule of 40. This is a data gap, not a judgement about the company · considered=[]
+  KC: stopped at Module A
+    A3: NOT_COMPUTABLE · reason=only 1 trailing quarters available, need 4; A4: NOT_COMPUTABLE · branch=share_count_growth · reason=share count history unavailable; dilution flag cannot be enforced · other_flags_hit=[] · checked=['restatement', 'auditor_change', 'going_concern', 'negative_equity_with_negative_ocf', 'delayed_filing', 'share_count_growth']; A5: FAIL · value=44.05 · threshold=12 · reason=latest financials 44.1 months old (limit 12) · gap_count=1 · missing_fields=['stale_financials'] · growth_routed=False · source_capability_gaps=["corporate_actions unavailable: corporate_actions: neither the price feed nor the filings reported any action; an empty list must not be read as 'none occurred'"]; A6: FAIL · value=0 · reason=could not be classified — these inputs were unavailable: TTM profitability, 5yr positive-FCF count, Rule of 40. This is a data gap, not a judgement about the company · considered=[]
+  LION: stopped at Module A
+    A2: FAIL · value=6.632 · threshold=1.725 · branch=sector · group=Services · group_median=1.1496867491464615 · debt_basis=summed · debt_plausibility=not questioned · taxonomy=VENDOR-SUBSTITUTE
+  LIVN: stopped at Module A
+    A6: FAIL · value=0 · reason=satisfied no classification's criteria · considered=[]
+  LMB: stopped at Module A
+    A2: NOT_COMPUTABLE · value=0.1584 · reason=no grouping reached 8 computable members; finest available was 'Construction - Special Trade Contractors' at industry with 2 · group=Construction - Special Trade Contractors · group_median=-0.9154040828616881; A6: FAIL · value=0 · reason=satisfied no classification's criteria · considered=[]
+  MAN: stopped at Module A
+    A2: FAIL · value=3.743 · threshold=1.725 · branch=sector · group=Services · group_median=1.1496867491464615 · debt_basis=summed · debt_plausibility=not questioned · taxonomy=VENDOR-SUBSTITUTE; A3: FAIL · value=0.3483 · threshold=0.8 · branch=profitable · reason=GAAP profit not backed by operating cash — the unrealised-gains pattern · ttm_ocf=41900000.0 · ttm_net_income=120300000.0
+  MDLZ: stopped at Module A
+    A2: FAIL · value=3.912 · threshold=2.164 · branch=sector · group=Manufacturing · group_median=1.4429640520502032 · debt_basis=summed · debt_plausibility=not questioned · taxonomy=VENDOR-SUBSTITUTE
+  MKC: stopped at Module A
+    A2: FAIL · value=3.594 · threshold=2.164 · branch=sector · group=Manufacturing · group_median=1.4429640520502032 · debt_basis=summed · debt_plausibility=not questioned · taxonomy=VENDOR-SUBSTITUTE; A3: FAIL · value=0.7654 · threshold=0.8 · branch=profitable · reason=GAAP profit not backed by operating cash — the unrealised-gains pattern · ttm_ocf=1140800000.0 · ttm_net_income=1490500000.0
+  MLCO: stopped at Module A
+    A2: NOT_COMPUTABLE · reason=leverage not computable — missing TTM EBITDA (fewer than 4 quarters carry it) · grouping=Services · level=sector · debt_basis=summed; A3: NOT_COMPUTABLE · reason=only 2 trailing quarters available, need 4; A4: NOT_COMPUTABLE · branch=share_count_growth · reason=share count history unavailable; dilution flag cannot be enforced · other_flags_hit=[] · checked=['restatement', 'auditor_change', 'going_concern', 'negative_equity_with_negative_ocf', 'delayed_filing', 'share_count_growth']; A5: FAIL · value=116.6 · threshold=12 · reason=latest financials 116.6 months old (limit 12) · gap_count=1 · missing_fields=['stale_financials'] · growth_routed=False · source_capability_gaps=["corporate_actions unavailable: corporate_actions: neither the price feed nor the filings reported any action; an empty list must not be read as 'none occurred'"]; A6: FAIL · value=0 · reason=could not be classified — these inputs were unavailable: TTM profitability. This is a data gap, not a judgement about the company · considered=[]
+  MNR: stopped at Module A
+    A2: NOT_COMPUTABLE · value=1.756 · reason=no grouping reached 8 computable members; finest available was 'Crude Petroleum & Natural Gas' at industry with 1 · group=Crude Petroleum & Natural Gas · group_median=1.7561884935064125
+  MS-PQ: stopped at Module A
+    A1: FAIL · value=-58,279,000,000 · threshold=1 · branch=operating_cash_flow · reason=neither branch satisfied · current_ratio=None · ttm_ocf=-58279000000.0; A2: FAIL · value=5.682 · threshold=-0.9075 · branch=sector · group=Finance, Insurance & Real Estate · group_median=-0.6050229168114349 · debt_basis=tagged · debt_plausibility=not questioned · taxonomy=VENDOR-SUBSTITUTE; A3: FAIL · value=-2.849 · threshold=0.8 · branch=profitable · reason=GAAP profit not backed by operating cash — the unrealised-gains pattern · ttm_ocf=-58279000000.0 · ttm_net_income=20454000000.0; A6: FAIL · value=0 · reason=could not be classified — these inputs were unavailable: 5yr positive-FCF count, Rule of 40. This is a data gap, not a judgement about the company · considered=[]
+  NIQ: stopped at Module A
+    A2: FAIL · value=3.46 · threshold=1.725 · branch=sector · group=Services · group_median=1.1496867491464615 · debt_basis=tagged · debt_plausibility=not questioned · taxonomy=VENDOR-SUBSTITUTE
+  NOG: stopped at Module A
+    A2: NOT_COMPUTABLE · reason=leverage not computable — missing TTM EBITDA (fewer than 4 quarters carry it) · grouping=Crude Petroleum & Natural Gas · level=industry · debt_basis=summed
+  NOVTU: stopped at Module A
+    UNIVERSE: FAIL · value=1,973,656 · threshold=2,000,000 · branch=adv; A2: FAIL · value=4.316 · threshold=2.164 · branch=sector · group=Manufacturing · group_median=1.4429640520502032 · debt_basis=tagged · debt_plausibility=not questioned · taxonomy=VENDOR-SUBSTITUTE
+  OGE: stopped at Module A
+    A2: FAIL · value=4.381 · threshold=3.8 · branch=sector · group=Transportation & Utilities · group_median=2.533226495726496 · debt_basis=summed · debt_plausibility=not questioned · taxonomy=VENDOR-SUBSTITUTE; A6: FAIL · value=0 · reason=satisfied no classification's criteria · considered=[]
+  OPLN: stopped at Module A
+    A2: NOT_COMPUTABLE · value=0.8405 · reason=no grouping reached 8 computable members; finest available was 'Retail-Auto Dealers & Gasoline Stations' at industry with 1 · group=Retail-Auto Dealers & Gasoline Stations · group_median=0.8404997094712376; A6: FAIL · value=0 · reason=satisfied no classification's criteria · considered=[]
+  OUST: stopped at Module A
+    A3: FAIL · value=16.46 · threshold=24 · branch=pre_profit_runway · ttm_ocf=-64814000.0; A4: FAIL · value=1 · threshold=0 · reason=share count +22.4%/yr · share_count_cagr=0.2242615880210146 · checked=['restatement', 'auditor_change', 'going_concern', 'negative_equity_with_negative_ocf', 'delayed_filing', 'share_count_growth']
+  PATH: stopped at Module A
+    A6: FAIL · value=0 · reason=satisfied no classification's criteria · considered=[]
+  PFSI: stopped at Module A
+    A1: FAIL · value=-233,758,000 · threshold=1 · branch=operating_cash_flow · reason=neither branch satisfied · current_ratio=None · ttm_ocf=-233758000.0; A2: NOT_COMPUTABLE · reason=leverage not computable — missing TTM EBITDA (fewer than 4 quarters carry it) · grouping=Finance, Insurance & Real Estate · level=sector · debt_basis=summed; A3: FAIL · value=-0.9762 · threshold=0.8 · branch=profitable · reason=GAAP profit not backed by operating cash — the unrealised-gains pattern · ttm_ocf=-233758000.0 · ttm_net_income=239456000.0; A6: FAIL · value=0 · reason=satisfied no classification's criteria · considered=[]
+  PHM: stopped at Module A
+    A3: FAIL · value=0.7839 · threshold=0.8 · branch=profitable · reason=GAAP profit not backed by operating cash — the unrealised-gains pattern · ttm_ocf=1408093000.0 · ttm_net_income=1796341000.0
+  PIPR: stopped at Module A
+    A6: FAIL · value=0 · reason=could not be classified — these inputs were unavailable: 5yr positive-FCF count, Rule of 40. This is a data gap, not a judgement about the company · considered=[]
+  PTEN: stopped at Module A
+    A2: NOT_COMPUTABLE · value=1.245 · reason=no grouping reached 8 computable members; finest available was 'Drilling Oil & Gas Wells' at industry with 3 · group=Drilling Oil & Gas Wells · group_median=1.244608876560333; A6: FAIL · value=0 · reason=satisfied no classification's criteria · considered=[]
+  QSR: stopped at Module A
+    A2: NOT_COMPUTABLE · value=4.521 · reason=no grouping reached 8 computable members; finest available was 'Retail-Eating  Places' at industry with 2 · group=Retail-Eating  Places · group_median=2.211114692932201
+  RAL: stopped at Module A
+    A2: NOT_COMPUTABLE · reason=leverage not computable — missing TTM EBITDA is not positive (-981,400,000); the ratio has no meaning against a negative denominator · grouping=Manufacturing · level=sector · debt_basis=summed; A6: FAIL · value=0 · reason=could not be classified — these inputs were unavailable: 5yr positive-FCF count. This is a data gap, not a judgement about the company · considered=[]
+  RBRK: stopped at Module C5
+    both anchors uncomputable — automatic FAIL; no valuation is possible
+  REPL: stopped at Module A
+    A3: FAIL · value=15.04 · threshold=24 · branch=pre_profit_runway · ttm_ocf=-245546000.0; A4: FAIL · value=1 · threshold=0 · reason=share count +15.7%/yr · share_count_cagr=0.15699047553801648 · checked=['restatement', 'auditor_change', 'going_concern', 'negative_equity_with_negative_ocf', 'delayed_filing', 'share_count_growth']; A6: FAIL · value=0 · reason=could not be classified — these inputs were unavailable: annual revenue, revenue growth, 2yr revenue CAGR, Rule of 40. This is a data gap, not a judgement about the company · considered=[]
+  RYAN: stopped at Module B
+    DataUnavailable: sector_price_to_book: B5 values against the sector multiple
+  SAIL: stopped at Module C5
+    both anchors uncomputable — automatic FAIL; no valuation is possible
+  SDRL: stopped at Module A
+    A2: NOT_COMPUTABLE · value=0.5962 · reason=no grouping reached 8 computable members; finest available was 'Drilling Oil & Gas Wells' at industry with 3 · group=Drilling Oil & Gas Wells · group_median=1.244608876560333
+  SJM: stopped at Module A
+    A2: FAIL · value=4.914 · threshold=2.164 · branch=sector · group=Manufacturing · group_median=1.4429640520502032 · debt_basis=summed · debt_plausibility=not questioned · taxonomy=VENDOR-SUBSTITUTE; A6: FAIL · value=0 · reason=satisfied no classification's criteria · considered=[]
+  SMCI: stopped at Module A
+    A3: FAIL · value=-1.73 · threshold=0.8 · branch=profitable · reason=GAAP profit not backed by operating cash — the unrealised-gains pattern · ttm_ocf=-6326384000.0 · ttm_net_income=3655920000.0
+  SOJE: stopped at Module A
+    UNIVERSE: FAIL · value=2,201,874 · threshold=5,000,000 · branch=adv; A5: FAIL · value=7.95 · threshold=6 · reason=latest financials 8.0 months old (limit 6) · gap_count=1 · missing_fields=['stale_financials'] · growth_routed=True · source_capability_gaps=["corporate_actions unavailable: corporate_actions: neither the price feed nor the filings reported any action; an empty list must not be read as 'none occurred'"]
+  SOLS: stopped at Module A
+    A4: NOT_COMPUTABLE · branch=share_count_growth · reason=share count history unavailable; dilution flag cannot be enforced · other_flags_hit=[] · checked=['restatement', 'auditor_change', 'going_concern', 'negative_equity_with_negative_ocf', 'delayed_filing', 'share_count_growth']; A6: FAIL · value=0 · reason=could not be classified — these inputs were unavailable: 5yr positive-FCF count. This is a data gap, not a judgement about the company · considered=[]
+  SPCX: stopped at Module A
+    A4: NOT_COMPUTABLE · branch=share_count_growth · reason=share count history unavailable; dilution flag cannot be enforced · other_flags_hit=[] · checked=['restatement', 'auditor_change', 'going_concern', 'negative_equity_with_negative_ocf', 'delayed_filing', 'share_count_growth']; A5: FAIL · value=2.201 · threshold=12 · reason=no annual financials; annual unavailable: financials: no revenue or net-income facts for SPCX (annual) · gap_count=2 · missing_fields=['annual_financials', 'annual'] · growth_routed=False · source_capability_gaps=[]; A6: FAIL · value=0 · reason=could not be classified — these inputs were unavailable: annual revenue, revenue growth, 2yr revenue CAGR, 3yr profitability, 5yr positive-FCF count, Rule of 40. This is a data gap, not a judgement about the company · considered=[]
+  SR: stopped at Module A
+    A2: FAIL · value=9.406 · threshold=3.8 · branch=sector · group=Transportation & Utilities · group_median=2.533226495726496 · debt_basis=summed · debt_plausibility=not questioned · taxonomy=VENDOR-SUBSTITUTE; A6: FAIL · value=0 · reason=could not be classified — these inputs were unavailable: annual revenue, revenue growth, 2yr revenue CAGR, 5yr positive-FCF count, Rule of 40. This is a data gap, not a judgement about the company · considered=[]
+  SRE: stopped at Module A
+    A5: FAIL · value=7.72 · threshold=6 · reason=latest financials 7.7 months old (limit 6) · gap_count=1 · missing_fields=['stale_financials'] · growth_routed=True · source_capability_gaps=[]
+  SUPN: stopped at Module A
+    A3: FAIL · value=0.2133 · threshold=0.8 · branch=profitable · reason=GAAP profit not backed by operating cash — the unrealised-gains pattern · ttm_ocf=96000000.0 · ttm_net_income=450000000.0
+  TFIN: stopped at Module B
+    DataUnavailable: sector_price_to_book: B3 values against the sector multiple
+  TRGP: stopped at Module A
+    A6: FAIL · value=0 · reason=satisfied no classification's criteria · considered=[]
+  TWST: stopped at Module B
+    MethodRefused: TWST: no positive base cash flow and no terminal margin; B2 refuses rather than approximating
+  UBER: stopped at Module C5
+    both anchors uncomputable — automatic FAIL; no valuation is possible
+  USB-PR: stopped at Module B
+    DataUnavailable: sector_price_to_book: B3 values against the sector multiple
+  VLO: stopped at Module A
+    A6: FAIL · value=0 · reason=could not be classified — these inputs were unavailable: 5yr positive-FCF count, Rule of 40. This is a data gap, not a judgement about the company · considered=[]
+  VLTO: stopped at Module B
+    DataUnavailable: revenue_history: B1 needs 5 years of revenue to cap growth
+  VOYG: stopped at Module A
+    A2: NOT_COMPUTABLE · reason=leverage not computable — missing TTM EBITDA is not positive (-163,763,000); the ratio has no meaning against a negative denominator · grouping=Manufacturing · level=sector · debt_basis=summed
+  WABC: stopped at Module B
+    DataUnavailable: sector_price_to_book: B3 values against the sector multiple
+  WFC-PA: stopped at Module B
+    DataUnavailable: sector_price_to_book: B3 values against the sector multiple
+  WFC-PD: stopped at Module B
+    DataUnavailable: sector_price_to_book: B3 values against the sector multiple
+  WFC-PY: stopped at Module B
+    DataUnavailable: sector_price_to_book: B3 values against the sector multiple
+  WLDN: stopped at Module A
+    A6: FAIL · value=0 · reason=satisfied no classification's criteria · considered=[]
+  WWW: stopped at Module A
+    A2: FAIL · value=2.786 · threshold=2.164 · branch=sector · group=Manufacturing · group_median=1.4429640520502032 · debt_basis=tagged · debt_plausibility=not questioned · taxonomy=VENDOR-SUBSTITUTE; A6: FAIL · value=0 · reason=satisfied no classification's criteria · considered=[]
+  XENE: stopped at Module A
+    A3: FAIL · value=2.782 · threshold=24 · branch=pre_profit_runway · ttm_ocf=-356098000.0; A6: FAIL · value=0 · reason=could not be classified — these inputs were unavailable: revenue growth, 2yr revenue CAGR, Rule of 40. This is a data gap, not a judgement about the company · considered=[]
+  XNCR: stopped at Module A
+    A2: NOT_COMPUTABLE · reason=leverage not computable — missing TTM EBITDA is not positive (-135,872,000); the ratio has no meaning against a negative denominator · grouping=Manufacturing · level=sector · debt_basis=summed; A3: FAIL · value=4.151 · threshold=24 · branch=pre_profit_runway · ttm_ocf=-172355000.0
+  XRAY: stopped at Module A
+    A2: FAIL · value=7.151 · threshold=2.164 · branch=sector · group=Manufacturing · group_median=1.4429640520502032 · debt_basis=summed · debt_plausibility=not questioned · taxonomy=VENDOR-SUBSTITUTE; A6: FAIL · value=0 · reason=satisfied no classification's criteria · considered=[]
+  ZION: stopped at Module B
+    DataUnavailable: sector_price_to_book: B3 values against the sector multiple
+------------------------------------------------------------------------------
+DIAGNOSTICS — why the screen produced what it produced
+------------------------------------------------------------------------------
+  REJECTION TAXONOMY
+    screened 117 · passed 3 · rejected 114
+    SAMPLE — 117 of 10317 filers the source indexes (1.1%). Every percentage below describes this sample. Run without --limit to describe the market.
+    UNIVERSE          2  (1.7%)
+             2  adv
+    A5                1  (0.9%)
+             1  missing: stale_financials
+    A1               22  (18.8%)
+            18  failed
+             3  operating_cash_flow
+             1  neither current ratio nor four quarters of operating cash fl
+    A2               43  (36.8%)
+            20  sector
+            12  no grouping reached 8 computable members
+             5  leverage not computable — missing TTM EBITDA is not positive
+             3  leverage not computable — missing total debt (no debt tag re
+             3  leverage not computable — missing TTM EBITDA (fewer than 4 q
+    A3                9  (7.7%)
+             5  profitable
+             3  pre_profit_runway
+             1  only 1 trailing quarters available
+    A4                2  (1.7%)
+             2  share count history unavailable
+    A6               13  (11.1%)
+            13  failed
+    B                 2  (1.7%)
+             1  MethodRefused
+             1  DataUnavailable
+    C5                4  (3.4%)
+             4  both anchors uncomputable
+    E                16  (13.7%)
+            10  discount not met
+             3  conviction not met
+             3  anchors confirm not met
+  
+    DOMINANT CAUSE: A2 / sector — 20 names (17.1%)
+  
+  C2 PEER AVAILABILITY
+    formed a set (>= 4 peers): 0/10 (0.0%)
+    median peers found: 0
+    candidates removed, by screen:
+           7  (50.0%)  growth band
+           5  (35.7%)  multiple not computable
+           2  (14.3%)  size band
+  
+    BINDING CONSTRAINT: growth band (7 candidates removed).
+    Fewer than half of names can form a peer set, so most run in SINGLE-ANCHOR MODE — a 10pp higher buy bar and conviction capped at 70. If this holds on real data it is a design-level finding (§18 stop condition 4), not a data gap: the screen above is the thing to change, and that is an annual-review decision.
+  
+  CONVICTION COMPONENT INDEPENDENCE
+    scored names: 19
+    correlations shown for reference only — fewer than 20 scored names, so any value here is noise and no redundancy verdict is given.
+      -0.49  momentum tiebreaker <-> valuation excess
+      +0.38  health margin <-> valuation excess
+      +0.33  health margin <-> momentum tiebreaker
+      +0.21  business quality <-> valuation excess
+      -0.20  anchor conservatism <-> business quality
+      -0.19  anchor conservatism <-> momentum tiebreaker
+      +0.08  anchor conservatism <-> health margin
+      -0.06  business quality <-> health margin
+      -0.02  business quality <-> momentum tiebreaker
+      -0.02  anchor conservatism <-> valuation excess
+------------------------------------------------------------------------------
+  VALUATION SENSITIVITY
+    valuations analysed: 23
+    FRAGILE (>25% swing on 1pp discount rate): 0
+    verdict does not survive perturbation: 10
+    more than 60% of value in the terminal assumption: 3
+  
+    Names whose buy case rests on the assumptions rather than the business:
+      BJRI
+      CBOE
+      DIS
+      GIC
+      HSY
+      MPLX
+      NOC
+      PDFS
+      TR
+      UNP
+==============================================================================
+All output is files plus console. Nothing executes.
