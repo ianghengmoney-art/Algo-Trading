@@ -1,11 +1,11 @@
 {
   "started_on": "2026-10-09",
   "leverage": 2.0,
-  "value": 89359.81769293094,
-  "level_at_rebalance": 16635.779296875,
-  "rebalanced_on": "2026-12-01",
-  "risk_on": true,
-  "signal_month": "2026-11",
+  "value": 85632.54187518815,
+  "level_at_rebalance": 16343.1396484375,
+  "rebalanced_on": "2026-12-31",
+  "risk_on": false,
+  "signal_month": "2026-12",
   "start_level": 17496.51953125,
   "log": [
     {
@@ -34,6 +34,15 @@
       "risk_on": true,
       "value": 89359.82,
       "action": "HOLD 2.0x THE S&P 500 (re-lever)"
+    },
+    {
+      "date": "2026-12-31",
+      "signal_month": "2026-12",
+      "month_end_level": 16343.14,
+      "average": 16535.73,
+      "risk_on": false,
+      "value": 85632.54,
+      "action": "HOLD T-BILLS (no stocks)"
     }
   ],
   "marks": [
@@ -315,7 +324,7 @@
     {
       "date": "2026-12-31",
       "level": 16343.14,
-      "value": 85804.15
+      "value": 85632.54
     }
   ]
 }

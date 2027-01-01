@@ -4,24 +4,20 @@
   "start_amount": 4000.0,
   "fx_start": 1.280400037765503,
   "lots": {
-    "UPRO": [
-      994.4808620558134,
-      "2026-10-09"
-    ],
     "SGOV": [
-      2040.9639367578197,
-      "2026-12-01"
+      2804.519240604031,
+      "2026-12-31"
     ]
   },
   "in_trend": {
-    "US stocks": true,
+    "US stocks": false,
     "Intl stocks": false,
     "Treasuries": false,
     "Gold": false
   },
-  "signal_month": "2026-11",
-  "orders": 3,
-  "commissions": 3.0,
+  "signal_month": "2026-12",
+  "orders": 4,
+  "commissions": 4.0,
   "log": [
     {
       "date": "2026-10-09",
@@ -44,6 +40,14 @@
       "equity_usd": 2858.27,
       "trades": [
         "SELL EFO to US$0 (was US$1,405)"
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "signal_month": "2026-12",
+      "equity_usd": 2805.52,
+      "trades": [
+        "SELL UPRO to US$0 (was US$757)"
       ]
     }
   ],
@@ -320,8 +324,8 @@
     },
     {
       "date": "2026-12-31",
-      "usd": 2805.52,
-      "local": 3658.93
+      "usd": 2804.52,
+      "local": 3657.37
     }
   ]
 }
