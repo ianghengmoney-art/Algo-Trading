@@ -1,0 +1,44 @@
+OK
+POSITION CHANGE: US stocks: SELL to T-bills
+
+MULTI-ASSET TREND (MA) — PAPER TRADING · 2026-12-31 close
+==============================================================================
+3.82x total across 4 sleeves, each in its market while above its 10-month average, else T-bills (docs/LEVERAGE_STRATEGY.md)
+started 2026-10-10 · paper value 136,066 (-9.20% since the first signal)
+
+SLEEVES (signal of 2026-12, set 2026-12-31)
+  US stocks    (^SP500TR) OUT · month-end 16,343.14 vs average 16,535.73 (-1.2%) · exposure 0 · since rebalance +0.0%
+  Intl stocks  (EFA     ) OUT · month-end 99.09 vs average 101.75 (-2.6%) · exposure 0 · since rebalance +0.0%
+  Treasuries   (IEF     ) OUT · month-end 89.62 vs average 91.04 (-1.6%) · exposure 0 · since rebalance +0.0%
+  Gold         (GLD     ) OUT · month-end 326.88 vs average 381.51 (-14.3%) · exposure 0 · since rebalance +0.0%
+  gross exposure 0 = 0.00x of equity
+  next signals: the last trading day of this month
+  CHANGES THIS MONTH: US stocks: SELL to T-bills
+
+MARGIN (futures; a call below 8% of gross exposure; set in scripts/leverage_config.json)
+  nothing held: no margin risk
+
+Simulated only. Nothing here places an order.
+==============================================================================
+
+==============================================================================
+ETF VERSION — PAPER ACCOUNT, SGD 4,000 (started 2026-10-09)
+==============================================================================
+value SGD 3,657 (-8.57%) · US$2,805 (-10.23% in US$) · exposure 0.00x
+orders 4 · commissions US$4
+
+  ETF    sleeve             US$   share    shares     price
+  SGOV   T-bills          2,805    100%     27.92    100.46
+
+  TRADES THIS MONTH (copy these if trading for real):
+    SELL UPRO to US$0 (was US$757)
+  Simulated only. Nothing here places an order.
+==============================================================================
+
+FUTURES CONTRACT TICKET — US$136,066 account at 3.82x
+  sleeve       instrument                               target    qty     actual  off by
+  US stocks    Micro E-mini S&P 500 (MES)                    0      0          0     +0%
+  Treasuries   10-year T-note (ZN)                           0      0          0     +0%
+  Gold         Micro gold (MGC)                              0      0          0     +0%
+  Intl stocks  EFA shares (EAFE futures too large)           0      0          0     +0%
+  Rounding to whole contracts moves each sleeve off its target; smaller accounts drift further.
